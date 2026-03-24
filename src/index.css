@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "VT323", monospace;
+}
+
+body {
+  font-family: "VT323", monospace;
+  background-color: #050505;
+  color: #00e5ff;
+  text-transform: uppercase;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Enhanced Static Neon Glows */
+.neon-text-cyan {
+  color: #fff;
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #00e5ff,
+    0 0 40px #00e5ff,
+    0 0 80px #00e5ff;
+}
+
+.neon-text-magenta {
+  color: #fff;
+  text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #ff0055,
+    0 0 40px #ff0055,
+    0 0 80px #ff0055;
+}
